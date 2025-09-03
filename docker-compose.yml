@@ -1,0 +1,12 @@
+#https://medium.com/@iaravinda33/integrating-keycloak-authentication-with-spring-boot-a-complete-guide-98df2c8d244a
+services:
+  keycloak:
+    container_name: keycloak_mechanikat
+    image: quay.io/keycloak/keycloak:25.0.5
+    environment:
+      - KEYCLOAK_ADMIN=admin
+      - KEYCLOAK_ADMIN_PASSWORD=admin
+    command:
+      - 'start-dev'
+    ports:
+      - 8085:8080
